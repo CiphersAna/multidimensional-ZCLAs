@@ -6,7 +6,7 @@ import parallel_search
 import search_spaces
 
 if __name__ == "__main__":
-    search_round = 6
+    search_round = 7
     search_space = search_spaces.get_search_space()
     cipher_name = "PRESENT"
     process_num = 32
